@@ -20,8 +20,9 @@ env:
   # The machine whose loader and pridem check read primer.yaml (DM-88: pridem
   # check runs as the runner's user, with HOME and DOCKER_CONFIG of that user).
   PRIDEM_COMMIT: c4b380041b3a8937dd1ebd1db439e12b159176a1
-  # The blank whose backend/primer_report the service carries (DM-66).
-  PRIMER_BLANK_COMMIT: 47f4e7c9a1092c17ef3fdc1b4658b05aa0b690d6
+  # The blank whose backend/primer_report the service carries (DM-66; DM-338:
+  # the warnings of /health, protocol 1.19).
+  PRIMER_BLANK_COMMIT: 90fb12e6a9d2caffe610de7a992d3eaabb34e76b
 
 jobs:
   backend:
